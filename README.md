@@ -1,38 +1,27 @@
-<h1 align="center">hey there 👋</h1>
+# Guilherme Akio Ishihara
 
-###
+**Desenvolvedor back-end Java** | Java, Spring Boot, SQL, APIs REST
 
-<h3 align="left">👩‍💻  About Me</h3>
+Desenvolvo, mantenho e dou suporte a sistemas de ponto de venda (PDV) com Java, VRaptor e MySQL. Nos meus projetos, crio APIs REST com Spring Boot, JPA e PostgreSQL. Formado em Engenharia de Software pela FIAP.
 
-###
+*Back-end developer from São Paulo, Brazil, working with Java, Spring Boot and SQL. English: C2 (EF SET).*
 
-<p align="left">I'm Guilherme Akio from São Paulo<br><br>- 📚 I'm currently learning Java and SQL</p>
+## Projetos em destaque
 
-###
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [AgendaFlow](https://github.com/Akiozin/AgendaFlow) | Plataforma de agendamentos para várias empresas, com bloqueio de horários conflitantes | Java 17, Spring Boot, React, PostgreSQL, Flyway, Docker |
+| [API de Loja Online](https://github.com/Akiozin/loja-online-api) | Cliente, carrinho, pedido e pagamento simulado, com testes de integração (equipe de 4, FIAP) | Java 17, Spring Boot, JPA, H2, Swagger |
+| [API de Upskilling](https://github.com/Akiozin/api-Upskilling) | Trilhas de aprendizagem e matrículas (equipe de 3, FIAP) | Java 17, Spring Boot, Flyway, H2, Swagger |
+| [API de Suporte](https://github.com/Akiozin/api-suporte) | Chamados técnicos com transição de status controlada (equipe de 4, FIAP) | Java 17, Spring Boot, Swagger |
 
-### 🚀 Languages and Tools I Use
+## Tecnologias
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-boostrap-0D1117?style=for-the-badge&logo=bootstrap&labelColor=0D1117)&nbsp;
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#) &nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+- **Back-end:** Java, Spring Boot, Spring Data JPA, Hibernate, VRaptor, APIs REST
+- **Banco de dados:** SQL, MySQL, PostgreSQL, MongoDB, Flyway
+- **Front-end:** React, JavaScript, HTML, CSS
+- **Ferramentas:** Git, Docker, Maven, Swagger (OpenAPI)
 
-###
+## Contato
 
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=akiozin&theme=dark" alt="GitHub Streak" /></a>
-</div>
-
-###
+[LinkedIn](https://www.linkedin.com/in/guilherme-akio-ishihara/) | [guilhermeakio28@gmail.com](mailto:guilhermeakio28@gmail.com)
