@@ -2,7 +2,7 @@
 
 **Desenvolvedor back-end Java** | Java, Spring Boot, SQL, APIs REST
 
-Desenvolvo, mantenho e dou suporte a sistemas de ponto de venda (PDV) com Java, VRaptor e MySQL. Nos meus projetos, crio APIs REST com Spring Boot, JPA e PostgreSQL. Concluí o curso de Engenharia de Software na FIAP em dezembro de 2026.
+Trabalhei 1 ano e 9 meses no desenvolvimento e suporte de sistemas de ponto de venda (PDV) com Java, VRaptor e MySQL. Nos meus projetos, crio APIs REST com Spring Boot, JPA e PostgreSQL. Concluí o curso de Engenharia de Software na FIAP em dezembro de 2026.
 
 *Back-end developer from São Paulo, Brazil, working with Java, Spring Boot and SQL. English: C2 (EF SET).*
 
